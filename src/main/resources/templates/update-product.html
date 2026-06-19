@@ -1,0 +1,27 @@
+<form action="/update" method="post">
+
+    <input type="hidden"
+           name="id"
+           th:value="${product.id}">
+
+    <input type="text"
+           name="name"
+           th:value="${product.name}">
+
+    <input type="number"
+           name="price"
+           th:value="${product.price}">
+
+    <input type="number"
+           name="quantity"
+           th:value="${product.quantity}">
+
+    <input type="text"
+           name="category"
+           th:value="${product.category}">
+
+    <button type="submit">
+        Update Product
+    </button>
+
+</form>

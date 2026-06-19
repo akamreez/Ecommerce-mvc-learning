@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Products</title>
+</head>
+
+<body>
+
+    <h1>All Products</h1>
+
+    <table border="1">
+
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Category</th>
+        </tr>
+
+        <!-- Loop through all products -->
+        <tr th:each="product : ${products}">
+
+            <!-- product.getId() -->
+            <td th:text="${product.id}"></td>
+
+            <!-- product.getName() -->
+            <td th:text="${product.name}"></td>
+
+            <!-- product.getPrice() -->
+            <td th:text="${product.price}"></td>
+
+            <!-- product.getQuantity() -->
+            <td th:text="${product.quantity}"></td>
+
+            <!-- product.getCategory() -->
+            <td th:text="${product.category}"></td>
+
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
